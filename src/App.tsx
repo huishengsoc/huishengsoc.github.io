@@ -56,14 +56,14 @@ const HARDWARE_IMAGES = {
 export default function App() {
   return (
     <div className="engineering-grid-bg relative min-h-screen w-full overflow-hidden flex flex-col justify-between selection:bg-[#00979D]/20 selection:text-slate-900">
-      <div className="pointer-events-none absolute top-4 sm:top-6 lg:top-8 xl:top-10 left-0 -translate-x-[41%] 2xl:-translate-x-[39%] w-[290px] sm:w-[370px] md:w-[430px] lg:w-[500px] xl:w-[630px] 2xl:w-[740px] -rotate-12 z-0">
+      <div className="pointer-events-none absolute top-2 sm:top-4 lg:top-6 left-0 -translate-x-[36%] w-[190px] sm:w-[230px] md:w-[260px] lg:w-[290px] xl:w-[360px] 2xl:w-[420px] -rotate-12 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.arduino}
           alt="Top-down view of an Arduino Uno R3 microcontroller board"
         />
       </div>
 
-      <div className="pointer-events-none absolute -top-6 right-0 translate-x-[43%] w-[320px] sm:w-[420px] md:w-[500px] lg:w-[620px] xl:w-[760px] 2xl:w-[880px] rotate-6 z-0">
+      <div className="pointer-events-none absolute -top-2 right-0 translate-x-[38%] w-[190px] sm:w-[230px] md:w-[260px] lg:w-[300px] xl:w-[370px] 2xl:w-[430px] rotate-6 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.pliers}
           alt="Top-down view of precision needle-nose pliers and a red multimeter probe"
@@ -73,42 +73,42 @@ export default function App() {
         />
       </div>
 
-      <div className="pointer-events-none hidden md:block absolute top-[33%] lg:top-[35%] left-0 -translate-x-[30%] xl:-translate-x-[27%] 2xl:-translate-x-[26%] w-[220px] lg:w-[360px] xl:w-[470px] 2xl:w-[580px] rotate-12 z-0">
+      <div className="pointer-events-none hidden lg:block absolute top-[29%] left-0 -translate-x-[32%] w-[210px] xl:w-[250px] 2xl:w-[295px] rotate-12 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.powerSupply}
           alt="Top-down view of an MB102 breadboard power supply module"
         />
       </div>
 
-      <div className="pointer-events-none hidden md:block absolute top-[32%] right-0 translate-x-[35%] w-[240px] lg:w-[310px] xl:w-[390px] 2xl:w-[450px] -rotate-12 z-0">
+      <div className="pointer-events-none hidden lg:block absolute top-[33%] right-0 translate-x-[35%] w-[170px] xl:w-[210px] 2xl:w-[245px] -rotate-12 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.multimeter}
           alt="Top-down view of a Klein Tools MM6000 digital multimeter"
         />
       </div>
 
-      <div className="pointer-events-none hidden md:block absolute md:top-[55%] lg:top-[55%] left-0 -translate-x-[40%] xl:-translate-x-[38%] 2xl:-translate-x-[36%] w-[360px] lg:w-[460px] xl:w-[580px] 2xl:w-[680px] rotate-6 z-0">
+      <div className="pointer-events-none hidden lg:block absolute top-[56%] left-0 -translate-x-[36%] w-[280px] xl:w-[360px] 2xl:w-[420px] rotate-6 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.servoDriver}
           alt="Top-down view of a PCA9685 16-channel PWM servo driver module"
         />
       </div>
 
-      <div className="pointer-events-none absolute bottom-2 sm:bottom-4 lg:bottom-6 xl:bottom-8 left-0 -translate-x-[38%] 2xl:-translate-x-[36%] w-[260px] sm:w-[330px] md:w-[380px] lg:w-[460px] xl:w-[580px] 2xl:w-[680px] -rotate-12 z-0">
+      <div className="pointer-events-none absolute bottom-4 lg:bottom-6 left-0 -translate-x-[36%] w-[190px] sm:w-[230px] md:w-[260px] lg:w-[280px] xl:w-[350px] 2xl:w-[410px] -rotate-12 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.ultrasonic}
           alt="Top-down view of an HC-SR04 ultrasonic distance sensor module"
         />
       </div>
 
-      <div className="pointer-events-none absolute bottom-16 sm:bottom-20 lg:bottom-24 xl:bottom-28 right-0 translate-x-[38%] w-[320px] sm:w-[410px] md:w-[480px] lg:w-[560px] xl:w-[720px] 2xl:w-[840px] -rotate-6 z-0">
+      <div className="pointer-events-none absolute bottom-4 lg:bottom-8 right-0 translate-x-[36%] w-[200px] sm:w-[240px] md:w-[270px] lg:w-[300px] xl:w-[380px] 2xl:w-[440px] -rotate-6 z-0">
         <TransparentDeskPhoto
           src={HARDWARE_IMAGES.breadboard}
           alt="Diagonal view of a blank white solderless breadboard"
         />
       </div>
 
-      <main className="relative z-10 w-full max-w-[520px] xl:max-w-[560px] mx-auto px-5 sm:px-8 pt-48 sm:pt-56 md:pt-44 lg:pt-16 pb-52 sm:pb-60 md:pb-48 lg:pb-24 flex-1 flex flex-col justify-center">
+      <main className="relative z-10 w-full max-w-[520px] xl:max-w-[540px] mx-auto px-5 sm:px-8 pt-36 sm:pt-40 md:pt-36 lg:pt-16 pb-36 sm:pb-40 md:pb-36 lg:pb-20 flex-1 flex flex-col justify-center">
         <header className="text-center mb-8 sm:mb-10">
           <div className="inline-flex items-center px-3 py-1 rounded-full bg-white border border-slate-800 shadow-[2px_2px_0px_#0F172A] mb-5">
             <span className="font-mono text-[11px] sm:text-xs font-semibold tracking-wider text-slate-800">
@@ -271,7 +271,7 @@ export default function App() {
         </div>
       </main>
 
-      <footer className="relative z-10 w-full max-w-[520px] xl:max-w-[560px] mx-auto px-5 sm:px-8 pb-6 text-center">
+      <footer className="relative z-10 w-full max-w-[520px] xl:max-w-[540px] mx-auto px-5 sm:px-8 pb-6 text-center">
         <p className="font-mono text-xs text-slate-500">
           Huish Engineering Society · Room M3 · Richard Huish College
         </p>

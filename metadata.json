@@ -1,0 +1,6 @@
+{
+  "name": "Huish Engineering Society",
+  "description": "Electronic engineering society at Richard Huish College. Meeting every Friday lunchtime at M3 for collaborative hardware and circuit projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
