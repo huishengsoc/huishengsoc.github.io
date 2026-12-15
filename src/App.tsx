@@ -1,4 +1,4 @@
-import { ArrowUpRight, Cpu, Sparkles, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Cpu, Sparkles, ExternalLink, Mail, Heart } from 'lucide-react';
 import { TransparentDeskPhoto } from './components/TransparentDeskPhoto';
 
 interface SocietyLink {
@@ -38,10 +38,23 @@ const IMPORTANT_LINKS: SocietyLink[] = [
     domain: 'arduino.cc/en/software',
     url: 'https://www.arduino.cc/en/software/',
   },
+  {
+    title: 'Adafruit',
+    domain: 'learn.adafruit.com',
+    url: 'https://learn.adafruit.com/guides/latest',
+  },
+  {
+    title: 'circuito.io',
+    domain: 'circuito.io',
+    url: 'https://www.circuito.io/',
+  },
 ];
 
 const CONTACT_FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSeDzAo2dvQbbSzWwYaf5f_QB2jMdeN3fNryFcMl7YkeiL3Pgw/viewform';
+
+const DONATE_URL =
+  'https://hcb.hackclub.com/donations/start/huish-engineering-society';
 
 const HARDWARE_IMAGES = {
   arduino: '/src/assets/images/arduino_uno_topdown_1797076144093.jpg',
@@ -123,14 +136,40 @@ export default function App() {
             Huish Engineering Society
           </h1>
 
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-lg bg-white border border-slate-900 shadow-[3px_3px_0px_#00979D]">
-            <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
-            </span>
-            <span className="font-mono text-xs sm:text-sm font-semibold text-slate-900">
-              Every Friday Lunchtime at M3
-            </span>
+          <div className="flex flex-col items-center gap-3">
+            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-lg bg-white border border-slate-900 shadow-[3px_3px_0px_#00979D]">
+              <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+              </span>
+              <span className="font-mono text-xs sm:text-sm font-semibold text-slate-900 whitespace-nowrap">
+                Every Friday Lunchtime at M3
+              </span>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={CONTACT_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="schematic-cta inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#007A7F] hover:bg-[#00696E] text-white font-mono text-xs sm:text-sm font-semibold border border-slate-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
+              >
+                <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span>Contact Us</span>
+                <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </a>
+
+              <a
+                href={DONATE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="schematic-cta inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#007A7F] hover:bg-[#00696E] text-white font-mono text-xs sm:text-sm font-semibold border border-slate-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
+              >
+                <Heart className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span>Donate</span>
+                <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </header>
 
@@ -215,18 +254,6 @@ export default function App() {
             </div>
           </section>
 
-          <section aria-label="Join the society" className="pt-2">
-            <a
-              href={CONTACT_FORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="schematic-cta w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-[#007A7F] hover:bg-[#00696E] text-white font-bold text-base sm:text-lg border border-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
-            >
-              <span>Contact Us / Join the Society</span>
-              <ArrowUpRight className="w-5 h-5 shrink-0" aria-hidden="true" />
-            </a>
-          </section>
-
           <section
             aria-label="Affiliated logos"
             className="schematic-card rounded-xl px-6 py-5 flex flex-wrap items-center justify-center gap-6 sm:gap-7"
@@ -252,18 +279,6 @@ export default function App() {
             <img
               src="/assets/aistudio/image_1cf0eb9c.png"
               alt="GitHub logo"
-              referrerPolicy="no-referrer"
-              className="h-11 w-11 sm:h-12 sm:w-12 object-contain select-none"
-            />
-            <img
-              src="/assets/aistudio/image_d879a512.png"
-              alt="TinkerCAD logo"
-              referrerPolicy="no-referrer"
-              className="h-11 w-11 sm:h-12 sm:w-12 object-contain select-none"
-            />
-            <img
-              src="/assets/aistudio/image_dcbdf758.png"
-              alt="Wokwi logo"
               referrerPolicy="no-referrer"
               className="h-11 w-11 sm:h-12 sm:w-12 object-contain select-none"
             />
